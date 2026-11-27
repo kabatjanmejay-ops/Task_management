@@ -40,7 +40,7 @@ A production-ready RESTful backend for task management built with Node.js, Expre
 ### Installation
 
 1. Clone the repository:
-   git clone [https://github.com/your-username/task-management-api.git](https://github.com/your-username/task-management-api.git)
+   git clone [https://github.com/kabatjanmejay-ops/Task_management.git](https://github.com/kabatjanmejay-ops/Task_management.git)
    cd task-management-api
 
 2. Install dependencies:
