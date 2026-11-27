@@ -60,10 +60,10 @@ A production-ready RESTful backend for task management built with Node.js, Expre
 4. Start the server:
    ```bash
    # Development
-   npm run dev
+   npm run run
 
    # Standard Node start
-   node server.js
+   node app.js
    ```
 
 ## Production Deployment (PM2)
@@ -78,9 +78,9 @@ Useful PM2 commands:
 
 ```bash
 pm2 status                         # Check running processes
-pm2 logs task-management-api       # Stream application logs
-pm2 reload task-management-api     # Zero-downtime reload
-pm2 stop task-management-api       # Stop the application
+pm2 logs Task_management       # Stream application logs
+pm2 reload Task_management     # Zero-downtime reload
+pm2 stop Task_management       # Stop the application
 ```
 
 ## API Endpoints
